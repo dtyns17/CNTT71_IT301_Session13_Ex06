@@ -50,5 +50,5 @@ def test_new_codes_no_new_codes_and_large_batch():
 
     result = new_codes(existing, incoming)
     assert len(result) == 30000
-    assert result[0] == "M030000"
+    assert result[0] == "M060000"
     assert result[-1] == "M089999"
